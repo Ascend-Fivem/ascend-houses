@@ -39,5 +39,5 @@ dependencies {
     'ascend-base',
     'ascend-interior',
     'ascend-clothing',
-    'ascends-weathersync'
+    'ascend-weathersync'
 }
