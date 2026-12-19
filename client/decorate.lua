@@ -37,7 +37,7 @@ local function EnableEditMode()
 	local pos = GetEntityCoords(PlayerPedId(), true)
 	curPos = { x = pos.x, y = pos.y, z = pos.z }
 	DecoMode = true
-	exports['ascend-target']:AllowTargeting(false)
+	exports.ox_target:disableTargeting(true)
 	LocalPlayer.state:set('inv_busy', true, true)
 	TriggerEvent('ascend-anticheat:client:ToggleDecorate', true)
 end
@@ -70,7 +70,7 @@ local function DisableEditMode()
 	SelectedObj = nil
 	peanut = false
 	DecoMode = false
-	exports['ascend-target']:AllowTargeting(true)
+	exports.ox_target:disableTargeting(false)
 	LocalPlayer.state:set('inv_busy', false, true)
 	TriggerEvent('ascend-anticheat:client:ToggleDecorate', false)
 end
